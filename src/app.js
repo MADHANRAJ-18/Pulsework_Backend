@@ -16,6 +16,7 @@ import dashboardRoutes from './routes/dashboardRoutes.js';
 import analyticsRoutes from './routes/analyticsRoutes.js';
 
 const app = express();
+app.set('trust proxy', 1);
 
 const allowedOrigin = process.env.CLIENT_URL || 'http://localhost:5173';
 
